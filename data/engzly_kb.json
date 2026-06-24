@@ -1,0 +1,242 @@
+[
+  {
+    "topic": "tasks",
+    "question": "How do I create a new task on Engzly?",
+    "answer": "To create a task: tap 'Create New Task' from your dashboard, fill in the task title and a clear description of exactly what needs to be done, set the pickup and drop-off locations using the map, and enter your budget. The AI will then estimate the time and cost before you confirm and post. Include as much detail as possible — the item size, any time constraints, special instructions — so helpers fully understand what is needed before accepting."
+  },
+  {
+    "topic": "tasks",
+    "question": "What kind of tasks can I post on Engzly?",
+    "answer": "You can post any inter-city task that requires a local helper physically present in another city. Common examples include: picking up and delivering documents or packages, purchasing specific items from local stores, handling government paperwork or administrative errands, collecting university certificates or submitting forms, checking on a property, and any other location-based task you cannot do remotely. Tasks must be legal, safe, and clearly described."
+  },
+  {
+    "topic": "tasks",
+    "question": "How does the AI estimate the cost and time for my task?",
+    "answer": "When you enter your task details and locations, Engzly's AI analyzes the task description, the distance between pickup and drop-off points, current live traffic data from Google Maps, and patterns from similar past tasks to generate a cost and time estimate. This estimate is shown to you before you confirm posting so you can adjust your budget if needed. Keep in mind it is an estimate — actual time may vary due to traffic, task complexity, or helper availability."
+  },
+  {
+    "topic": "tasks",
+    "question": "Can I edit or cancel my task after posting it?",
+    "answer": "Cancellation depends on task status. Before a helper accepts: you can cancel anytime for a full refund with no penalties. After a helper accepts but before they start: cancellation is possible but a small cancellation fee applies, and the remainder is refunded. After the helper has started: no refund is issued since the helper has already invested time and effort. You cannot edit a task's details after it has been accepted — you would need to cancel and repost with the corrected information."
+  },
+  {
+    "topic": "tasks",
+    "question": "How do I track my task in real time?",
+    "answer": "Once a helper accepts your task, open the Task Details page on your dashboard to see live GPS tracking. The map shows the helper's current position, the pickup location, the drop-off point, and a continuously updated ETA based on live traffic. You will also receive push notifications at key milestones: when the helper starts moving, when they pick up the item, when they are heading to the drop-off, and when the task is marked complete."
+  },
+  {
+    "topic": "tasks",
+    "question": "What happens if no helper accepts my task?",
+    "answer": "Your task stays open and visible to all verified helpers in that city. If it has been open for too long without a response, you will receive a notification. To increase your chances: try raising your budget, simplifying the task description, or adjusting the timing. If no helper accepts after an extended period, you can cancel the task for a full refund. You can also repost with improved details to attract more interest."
+  },
+  {
+    "topic": "tasks",
+    "question": "How do I know when my task is completed?",
+    "answer": "When the helper finishes the task, they upload proof of completion (photos, receipts, or relevant documents) through the app. You receive a push notification to review the proof. If you are satisfied, tap 'Confirm Completion' and the payment is released to the helper. If something is wrong or the task was not done as requested, do not confirm — instead tap 'Open Dispute' to involve the admin team for review before any payment is released."
+  },
+  {
+    "topic": "helpers",
+    "question": "How do I become a helper on Engzly?",
+    "answer": "To become a helper: download the Engzly app, register an account, select 'Register as Helper', and complete identity verification by uploading a valid government-issued ID (national ID, passport, or driver's license). Once your identity is verified — usually within a few hours — your helper profile is activated and you can start browsing available tasks on the map in your area. A verified badge on your profile increases client trust and your chances of being selected."
+  },
+  {
+    "topic": "helpers",
+    "question": "How do helpers find and accept tasks?",
+    "answer": "Helpers see available tasks as pins on a map view centered on their current location. Tap any task pin to view full details: the task description, pickup and drop-off locations, offered payment, and estimated time. If you want to accept, tap 'Accept Task'. Tasks are assigned first-come first-served — if another helper accepts before you, you will be notified that the task is no longer available. You can filter tasks by distance or budget to find the most suitable ones."
+  },
+  {
+    "topic": "helpers",
+    "question": "How does Engzly match helpers to tasks?",
+    "answer": "When a client posts a task, Engzly's AI matching system scores all currently available verified helpers in the target city based on three main factors: proximity to the pickup location, overall star rating and review sentiment, and historical task completion rate (reliability). The top 3 highest-scoring helpers are suggested to the client. Any other verified helper in the area can also accept the task from the map before being specifically matched."
+  },
+  {
+    "topic": "helpers",
+    "question": "Can I work as both a client and a helper on Engzly?",
+    "answer": "Yes. A single Engzly account supports both roles. From your dashboard, switch between the Client view to post tasks and the Helper view to browse and accept tasks. Your ratings, reviews, and earnings are tracked separately for each role, so your performance as a helper does not affect your reputation as a client and vice versa."
+  },
+  {
+    "topic": "helpers",
+    "question": "What do I do if I cannot complete an accepted task?",
+    "answer": "Cancel as early as possible through the task page in the app. Frequent cancellations after acceptance will damage your reliability score and can result in account restrictions or suspension. If there is a genuine emergency, first contact the client through in-app chat to explain the situation, then proceed with the cancellation. The system applies the cancellation policy based on how far into the task you are — early cancellations have less impact on your rating than last-minute ones."
+  },
+  {
+    "topic": "helpers",
+    "question": "How do I submit proof that I completed a task?",
+    "answer": "When you finish the task, go to the task page and tap 'Submit Proof of Completion'. Upload clear photos of the delivered item, receipts, signed documents, or any evidence showing the task was done as requested. The client reviews your proof and confirms completion, which triggers the payment release to your account. Make sure your proof is clear, well-lit, and directly demonstrates the task was completed — blurry or irrelevant photos may cause the client to open a dispute."
+  },
+  {
+    "topic": "helpers",
+    "question": "What is the minimum rating required to stay active as a helper?",
+    "answer": "Engzly monitors helper ratings continuously. If your rating drops significantly below the platform average due to poor task performance, frequent cancellations, or negative reviews, your account may be flagged for review by the admin team. Depending on the severity, you may receive a warning, a temporary restriction on accepting new tasks, or a suspension. Maintaining clear communication with clients, completing tasks as described, and submitting proper proof are the best ways to keep a strong rating."
+  },
+  {
+    "topic": "payments",
+    "question": "How does payment work on Engzly?",
+    "answer": "Engzly uses a secure escrow payment system. When a client posts a task and a helper is assigned, the client's payment is locked in escrow by the platform — neither the client nor the helper can access it. Funds are released to the helper only after the client confirms successful task completion. This protects both parties: clients do not pay until the work is done correctly, and helpers are guaranteed payment once the client confirms. If a dispute is opened, funds remain locked until the admin team resolves the case."
+  },
+  {
+    "topic": "payments",
+    "question": "What payment methods are accepted on Engzly?",
+    "answer": "Engzly accepts payments through its integrated secure payment gateway, which is PCI DSS compliant. Supported methods include major credit and debit cards. The platform does not handle cash — all transactions are digital, encrypted, and fully traceable. This ensures security for both parties and provides a clear payment record that can be referenced in case of any dispute."
+  },
+  {
+    "topic": "payments",
+    "question": "When does the helper receive their payment?",
+    "answer": "Payment is released to the helper's Engzly wallet after two conditions are met: they upload valid proof of task completion, and the client confirms the task is done. If the client does not respond within the allowed review window after proof is submitted, the system automatically releases the funds to protect the helper. Once in your wallet, you can withdraw earnings to your linked bank account at any time from the wallet section in your profile."
+  },
+  {
+    "topic": "payments",
+    "question": "What happens to my payment if I cancel a task?",
+    "answer": "Refund policy depends on when you cancel. Before any helper accepts: full refund, no fees, no waiting. After a helper accepts but before they start the task: a small cancellation fee is deducted and the rest is refunded. After the helper has started the task: no refund is issued since the helper has already invested time and effort. The exact cancellation fee and conditions are always shown in the app before you confirm a cancellation, so you can make an informed decision."
+  },
+  {
+    "topic": "payments",
+    "question": "What is the Engzly service fee?",
+    "answer": "Engzly charges a small service fee on each completed transaction to cover platform maintenance, payment processing, AI matching, fraud detection, and customer support. The exact fee percentage is shown transparently in the cost breakdown before you confirm posting your task — you always see the total amount including the service fee before committing. There are no hidden charges."
+  },
+  {
+    "topic": "payments",
+    "question": "Is my payment information secure on Engzly?",
+    "answer": "Yes. Engzly is PCI DSS (Payment Card Industry Data Security Standard) compliant. All payment data is encrypted in transit using SSL/TLS and encrypted at rest on secure servers. Engzly never stores your full card number. The escrow system means your money is held securely and only released when task completion conditions are met, protecting you from fraud or non-delivery."
+  },
+  {
+    "topic": "payments",
+    "question": "How do I withdraw my earnings from Engzly?",
+    "answer": "Go to your profile and open the Wallet section. Your available balance shows all earnings from completed tasks. Tap 'Withdraw' and select your linked bank account as the destination. Enter the amount you want to withdraw and confirm. Withdrawals are typically processed within 1 to 3 business days depending on your bank. Make sure your bank account details are correctly saved in your profile settings before requesting a withdrawal to avoid delays."
+  },
+  {
+    "topic": "tracking",
+    "question": "How does real-time task tracking work?",
+    "answer": "Engzly uses Google Maps GPS integration to show the helper's live location while they are executing your task. From the Task Details page, you see a live map with the helper's current position, the pickup location, and the drop-off location. The ETA is calculated and updated continuously based on live traffic data. You also receive automatic push notifications at every key milestone so you always know exactly what is happening with your task."
+  },
+  {
+    "topic": "tracking",
+    "question": "What if I lose GPS signal or the tracking stops?",
+    "answer": "If GPS tracking is interrupted due to poor connectivity on either side, the app shows the last known location with a reconnecting indicator. The system retries the connection automatically. If tracking is lost for an extended period, both you and the helper are notified. While waiting for tracking to restore, you can contact the helper directly through the in-app chat to get a manual status update. Tracking data is logged throughout the task and can be used as evidence in disputes."
+  },
+  {
+    "topic": "tracking",
+    "question": "Can I communicate with my helper during the task?",
+    "answer": "Yes. Engzly has a built-in live chat accessible from the task page. You can send text messages, share images (for example, a photo of the exact item to pick up or a specific location), and share your live location with the helper. All communication is kept inside the app — your personal phone number is never shared. The full chat history is saved and can be reviewed by the admin team if a dispute is opened."
+  },
+  {
+    "topic": "tracking",
+    "question": "Does Engzly have an AI chatbot for support?",
+    "answer": "Yes. Engzly includes a built-in AI assistant accessible from the app at any time. It can answer questions about how the platform works, explain task statuses, walk you through creating a task or registering as a helper, clarify payment and refund policies, and guide you through opening a dispute. The assistant is available 24/7. For account-specific issues or complex problems that the assistant cannot resolve, it will escalate your case to the human admin support team."
+  },
+  {
+    "topic": "ratings",
+    "question": "How does the rating system work on Engzly?",
+    "answer": "After every successfully completed task, both the client and the helper rate each other on a scale of 1 to 5 stars and can leave a written review. Ratings are public and visible on both user profiles. Engzly's AI analyzes the sentiment of written reviews to detect fake, biased, or inappropriate feedback. Your overall rating is the running average of all past ratings and directly influences how often you are matched as a helper or how likely helpers are to accept your tasks as a client."
+  },
+  {
+    "topic": "ratings",
+    "question": "Can I report a fake or inappropriate review?",
+    "answer": "Yes. Engzly's AI automatically scans all submitted reviews for inappropriate content, spam, coordinated fake patterns, and guideline violations. If you believe a review on your profile is fake or unfair, tap the flag icon next to the review on your profile page. An admin will investigate and may remove the review or take action against the account that submitted it. Submitting a false flag report yourself may result in a warning on your own account."
+  },
+  {
+    "topic": "ratings",
+    "question": "How does my rating affect my account?",
+    "answer": "For helpers: a higher rating increases your visibility in the AI's recommended matches, meaning you receive more task suggestions and clients are more likely to choose you. For clients: a consistently low rating may discourage helpers from accepting your tasks. For both roles: ratings below a critical threshold can trigger an admin review of your account, which may result in restrictions. Clear communication, reliability, and treating the other party fairly are the most effective ways to maintain a strong rating."
+  },
+  {
+    "topic": "ratings",
+    "question": "Can I rate a task that ended in a dispute?",
+    "answer": "Ratings are only available for tasks marked as successfully completed. If a dispute is resolved in your favor by the admin team, the option to leave a rating may still appear depending on the resolution type. Tasks that are cancelled or end in a full refund without completion do not generate a rating prompt for either side. This prevents unfair ratings from tasks that were never properly completed."
+  },
+  {
+    "topic": "disputes",
+    "question": "What should I do if there is a problem with my completed task?",
+    "answer": "Do not confirm task completion if you are unsatisfied. From the task page, tap 'Open Dispute' before confirming. Describe the issue in detail and attach all relevant evidence: photos showing the problem, screenshots of your in-app chat with the helper, and any receipts or documents. The payment will remain locked in escrow while the admin team reviews your case. Confirming completion before opening a dispute releases the payment to the helper and makes it much harder to recover funds afterward."
+  },
+  {
+    "topic": "disputes",
+    "question": "How does Engzly resolve disputes between clients and helpers?",
+    "answer": "When a dispute is opened, an Engzly admin reviews all available evidence from both parties: the helper's proof of completion photos, the client's complaint and evidence, the full in-app chat history, and the GPS tracking data from the task. Based on this review, the admin makes a resolution decision which may include: releasing payment in full to the helper, issuing a full or partial refund to the client, or requiring the helper to redo the task. Both parties are notified of the decision with a full explanation."
+  },
+  {
+    "topic": "disputes",
+    "question": "How long does dispute resolution take?",
+    "answer": "Engzly aims to resolve disputes within 24 to 48 hours of submission. Complex cases requiring deeper investigation may take up to 72 hours. You receive in-app notifications at each stage of the review process so you are never left waiting without an update. During this entire period, the payment remains safely locked in escrow — neither party can access it until the admin delivers a final decision."
+  },
+  {
+    "topic": "disputes",
+    "question": "What if I disagree with the admin's dispute decision?",
+    "answer": "If you believe the admin's decision is incorrect or unfair, you can submit a formal appeal through the Support section of the app. Include any additional evidence that was not part of your original dispute submission. Appeals are reviewed by a senior admin. The outcome of the appeal is final. All dispute decisions consider the full chat history, GPS data, proof submissions, and both parties' statements — the process is designed to be fair and evidence-based."
+  },
+  {
+    "topic": "account",
+    "question": "How do I register on Engzly?",
+    "answer": "Open the Engzly app and tap 'Register'. You can sign up using your email address or phone number. An OTP (one-time password) will be sent to verify your contact information — enter it to activate your account. Complete your profile details and accept the terms of service. Your basic account is ready immediately. To unlock all features, especially accepting paid tasks as a helper and using the payment system, you must complete identity verification afterward."
+  },
+  {
+    "topic": "account",
+    "question": "How do I verify my identity on Engzly?",
+    "answer": "Go to your profile settings and tap 'Verify Identity'. Upload a clear, well-lit photo of a valid government-issued ID — national ID, passport, or driver's license are all accepted. The system reviews your submission, which typically takes a few hours. Once approved, a 'Verified' badge appears on your profile. Verified accounts can accept paid tasks as helpers, and clients are significantly more likely to trust and choose verified profiles."
+  },
+  {
+    "topic": "account",
+    "question": "What happens if I forget my password?",
+    "answer": "On the login screen, tap 'Forgot Password'. Enter your registered email address or phone number. You will receive either an OTP or a password reset link — follow the instructions to create a new password. If you no longer have access to your registered email or phone number, contact Engzly support through the website's contact page for account recovery. Do not share your OTP or reset link with anyone."
+  },
+  {
+    "topic": "account",
+    "question": "Can my account be suspended or banned?",
+    "answer": "Yes. Engzly's AI fraud detection system monitors all accounts for suspicious behavior including: repeated task cancellations after acceptance, duplicate account creation, unusual messaging patterns, submission of fake proof, and irregular payment activity. Flagged accounts are reviewed by an admin team. Depending on the severity of the violation, consequences range from a warning and temporary suspension to a permanent ban. You can appeal a suspension through the Support section of the app with an explanation and any supporting evidence."
+  },
+  {
+    "topic": "account",
+    "question": "How do I contact Engzly support?",
+    "answer": "There are three ways to reach Engzly support: first, use the in-app AI chatbot for instant answers to common platform questions — it is available 24/7. Second, submit a support ticket through the in-app support form for complex or account-specific issues — the admin team typically responds within 24 hours. Third, use the website contact page for general inquiries. For urgent matters related to payments, safety, or a time-sensitive task issue, mark your ticket as high priority so the team can address it faster."
+  },
+  {
+    "topic": "account",
+    "question": "How do I delete my Engzly account?",
+    "answer": "To delete your account, go to Profile Settings and scroll to the bottom to find the 'Delete Account' option. Before deletion is processed, make sure you have no active tasks, pending payments, or open disputes — the system will block deletion if any of these are unresolved. Once confirmed, your account and personal data are permanently removed from the platform in accordance with data privacy regulations. This action is irreversible, so ensure you have withdrawn any remaining wallet balance before proceeding."
+  },
+  {
+    "topic": "matching",
+    "question": "How does Engzly's AI recommend the best helpers?",
+    "answer": "When you post a task, Engzly's AI evaluates all currently available verified helpers in the target city. Each helper is scored based on: their proximity to the task's pickup location, their overall star rating combined with the sentiment analysis of their written reviews, and their historical task completion rate. The top 3 helpers with the highest combined score are suggested to you. The AI is designed to be fair and unbiased, giving equal opportunity to all qualified helpers regardless of how long they have been on the platform."
+  },
+  {
+    "topic": "matching",
+    "question": "Can I choose my own helper instead of using the AI recommendation?",
+    "answer": "Yes. While the AI provides the top 3 recommendations, you can also browse all available verified helpers in the target city, view their full profiles, read their past reviews, and request a specific helper you have worked with before or prefer. The task stays open until your preferred helper accepts it. If they do not respond within a set time window, the system notifies you and suggests other available helpers so your task is not left waiting indefinitely."
+  },
+  {
+    "topic": "matching",
+    "question": "What if the AI recommended helpers are not available?",
+    "answer": "If none of the top recommended helpers are available or they decline the task, the task automatically stays open and visible to all other verified helpers in the area on the map. You can also try increasing the task budget to attract more interest, or adjust the task timing if it is flexible. If no helper accepts after an extended waiting period, you will receive a notification and can cancel the task for a full refund, then repost with improved details."
+  },
+  {
+    "topic": "general",
+    "question": "What is Engzly?",
+    "answer": "Engzly is an AI-powered platform that connects clients who need tasks completed in specific cities with reliable, verified local helpers. Instead of traveling yourself or relying on unknown contacts, you post your task on Engzly, get matched with a verified helper near the task location, track progress in real time via GPS, communicate through in-app chat, and pay securely through the platform's escrow system. Engzly handles everything from AI matching and live tracking to secure payment and dispute resolution — all in one app."
+  },
+  {
+    "topic": "general",
+    "question": "Is Engzly available in my city?",
+    "answer": "Engzly is designed to work in any city where verified helpers have registered. Coverage depends on the number of active helpers in a given city. When you post a task, the system checks helper availability in your target city in real time. If no helpers are currently active there, you will be notified immediately. As the platform grows, more cities and helpers are added continuously — you can check current coverage from the map view in the app before posting."
+  },
+  {
+    "topic": "general",
+    "question": "Is my personal information safe on Engzly?",
+    "answer": "Yes. Engzly protects all user data with SSL/TLS encryption in transit and encryption at rest on secure servers. Your identity documents are used only for verification and stored securely with restricted access. The platform does not share your personal information with third parties except as required by law. All communication between clients and helpers happens inside the app — your personal phone number and email address are never shared with other users."
+  },
+  {
+    "topic": "general",
+    "question": "What devices can I use Engzly on?",
+    "answer": "Engzly is available as a mobile app on both iOS and Android, and as a web application accessible from any browser. The platform uses a responsive design that works on smartphones, tablets, and desktops. The mobile app is recommended for the best experience since it gives you access to live GPS tracking, real-time push notifications, and camera features for uploading task proof — all essential for active task management."
+  },
+  {
+    "topic": "general",
+    "question": "How does Engzly prevent fraud?",
+    "answer": "Engzly uses a multi-layer AI-powered fraud detection system that continuously monitors for: duplicate account creation, abnormal cancellation patterns, suspicious messaging behavior, submission of fake or recycled proof photos, and unusual payment activity. Suspicious accounts are automatically flagged for admin review. Identity verification for all helpers adds a strong trust layer. The escrow payment system prevents payment fraud by ensuring funds are only released after confirmed task completion. All actions on the platform are logged and traceable."
+  },
+  {
+    "topic": "general",
+    "question": "How do I get help if I have an urgent or serious problem?",
+    "answer": "For urgent issues: open the app and go to the Support section, submit a support ticket and mark it as 'High Priority' — the admin team will prioritize it. If your issue is related to a specific task, open a dispute directly from the task page to freeze the payment in escrow while the case is reviewed. For safety concerns or serious fraud, use the website contact page to reach the team directly. The in-app AI chatbot is also available 24/7 for immediate guidance on what steps to take."
+  }
+]
