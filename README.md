@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Engzly Assistant — AI-Powered Platform Chatbot (Local NLP)
 
 A domain-restricted chatbot for the **Engzly** inter-city task platform, with text and voice interaction.
@@ -101,3 +102,6 @@ Restart the app — embeddings rebuild automatically.
 - **Retrieval confidence cutoff:** `retrieval_threshold` in `EngzlyChatbot.__init__` (`chatbot/chatbot.py`).
 - **Whisper size:** `model_size` in `app.py` (`tiny`, `base`, `small`, `medium`, `large-v3`).
 - **LLM:** swap `llm_model` in `EngzlyChatbot.__init__` for any HuggingFace chat model.
+=======
+# engzly-chatbot
+>>>>>>> 189de5c2014f9d6eec0600656355850c39fb8dce
